@@ -1,0 +1,4 @@
+name: ChickenTab
+version: '1.0.0'
+main: dev.chickentab.ChickenTab
+api-version: '1.21.11'
