@@ -16,7 +16,7 @@ public class ChickenTab extends JavaPlugin {
     }
 
     private void update() {
-        Component header = Component.text("EntropyMC", NamedTextColor.PURPLE, TextDecoration.BOLD)
+        Component header = Component.text("EntropyMC", NamedTextColor.LIGHT_PURPLE, TextDecoration.BOLD)
                 .append(Component.newline());
         String tps = String.format(Locale.US, "%.2f", Math.min(20.0, getServer().getTPS()[0]));
         int online = getServer().getOnlinePlayers().size();
