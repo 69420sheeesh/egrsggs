@@ -22,9 +22,9 @@ public class ChickenTab extends JavaPlugin {
         int online = getServer().getOnlinePlayers().size();
 
         for (Player p : getServer().getOnlinePlayers()) {
-            Component footer = Component.text(
+            Component footer = Component.newline().append(Component.text(
                     tps + " tps \u2014 " + online + " players online \u2014 " + p.getPing() + " ping",
-                    NamedTextColor.DARK_GRAY);
+                    NamedTextColor.DARK_GRAY));
             p.sendPlayerListHeaderAndFooter(header, footer);
         }
     }
